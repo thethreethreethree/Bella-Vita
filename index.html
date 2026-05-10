@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella Vita — Italian Beachfront Restaurant & Bar | El Nido, Palawan</title>
+  <meta name="description" content="Authentic Italian cuisine, wood-fired pizzas, handcrafted cocktails & breathtaking sunset views on Corong Corong Beach, El Nido, Palawan. Open until 9:30 PM." />
+  <meta property="og:title" content="Bella Vita — El Nido, Palawan" />
+  <meta property="og:description" content="Beachfront Italian restaurant with wood-fired pizza, fresh pasta & tropical cocktails on Corong Corong Beach." />
+  <meta property="og:image" content="assets/489909190_2115142045617023_3228849840589832804_n..jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Raleway:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ─── FLOATING SOCIAL BUTTONS ─── -->
+  <div class="float-social">
+    <a href="https://www.instagram.com/bellavitaelnido/" target="_blank" rel="noopener" class="float-btn float-ig" aria-label="Follow us on Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/639053648534" target="_blank" rel="noopener" class="float-btn float-wa" aria-label="Chat with us on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bella">Bella</span><span class="logo-vita">Vita</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#contact" class="nav-cta">Reserve a Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section id="home" class="hero">
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+        <source src="assets/AQOnm9PEkyME8nmHOJLJU_ZLPT-sYJiKBIPLg1tswbL6AxySMYKGLoNZx1-CZhdDvWnrBzY2KNBsueHjHO4Ehz0oJW0_JI59.mp4" type="video/mp4" />
+        <source src="assets/AQOLSJ1wbhEGCVJs4yZYFknqc5RdZrAFGlr1l-ZtY3l0wAAZFT5s8REwIWFJk6T4GOOJx9H_hocqVBmB6-VEw1qtc9uxq5fw.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <img src="assets/489909190_2115142045617023_3228849840589832804_n..jpg" alt="Bella Vita at sunset" class="hero-fallback" />
+    </div>
+    <div class="hero-content">
+      <p class="hero-tagline">Corong Corong Beach · El Nido · Palawan</p>
+      <h1 class="hero-title">
+        <span class="hero-bella">Bella</span>
+        <span class="hero-vita">Vita</span>
+      </h1>
+      <p class="hero-sub">Italian cuisine · Wood-fired pizza · Sunset cocktails</p>
+      <div class="hero-badges">
+        <span class="badge"><i class="fas fa-award"></i> TripAdvisor Travellers' Choice</span>
+        <span class="badge"><i class="fas fa-fire"></i> Authentic Brick Oven</span>
+        <span class="badge"><i class="fas fa-umbrella-beach"></i> Beachfront Dining</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── HAPPY HOUR BANNER ─── -->
+  <div class="happy-banner">
+    <div class="happy-inner">
+      <i class="fas fa-cocktail"></i>
+      <p><strong>Daily Happy Hour</strong> — 2-for-1 Cocktails &nbsp;·&nbsp; Ask our staff for today's specials</p>
+      <i class="fas fa-cocktail"></i>
+    </div>
+  </div>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main reveal">
+            <img src="assets/487184907_2105503406580887_7082003818802948814_n..jpg" alt="Bella Vita interior at sunset" />
+          </div>
+          <div class="about-img-accent reveal reveal-delay">
+            <img src="assets/629356719_18349282915231317_9135819994162829078_n..webp" alt="Bella Vita exterior at night" />
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">La Bella Vita.<br /><em>The Beautiful Life.</em></h2>
+          <p>Founded in October 2016 by Italian-trained chef Oliver, Bella Vita began as a humble pizza delivery venture before blossoming into El Nido's most beloved beachfront resto-bar.</p>
+          <p>Perched right on Corong Corong Beach with breathtaking views over Bacuit Bay, we bring authentic Italian flavours — crafted from imported ingredients and the finest local produce — to paradise.</p>
+          <p>Our bamboo décor, sandy floors, open-air seating, and warm string lights create a cozy beach-chic atmosphere that feels like home, no matter where you're from.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">2016</span>
+              <span class="stat-label">Est.</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">9+</span>
+              <span class="stat-label">Years of <em>La Dolce Vita</em></span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num">★ #1</span>
+              <span class="stat-label">Pizza in El Nido</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MENU ─── -->
+  <section id="menu" class="menu-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What We Serve</p>
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-desc">Crafted with passion, imported ingredients, and the flavours of Italy — right by the sea.</p>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-tab="food">Food</button>
+        <button class="tab-btn" data-tab="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-panels">
+        <!-- FOOD -->
+        <div class="menu-panel active" id="tab-food">
+          <div class="menu-category">
+            <h3 class="cat-title"><i class="fas fa-fire-flame-curved"></i> Wood-Fired Pizzas</h3>
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="menu-card-img">
+                  <img src="assets/655600700_18166426861414335_567107066812186632_n..jpg" alt="Margherita Pizza" />
+                </div>
+                <div class="menu-card-body">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Margherita</span>
+                    <span class="menu-price">₱380</span>
+                  </div>
+                  <p class="menu-desc">San Marzano tomato, fior di latte mozzarella, fresh basil, extra virgin olive oil</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-img">
+                  <img src="assets/650292356_17982052364973238_6993635938348996766_n..jpg" alt="Wood-fired pizza" />
+                </div>
+                <div class="menu-card-body">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Truffle</span>
+                    <span class="menu-price">₱520</span>
+                  </div>
+                  <p class="menu-desc">Black truffle cream, mozzarella, mushrooms, fresh rocket, shaved parmesan</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Prosciutto e Rucola</span>
+                    <span class="menu-price">₱490</span>
+                  </div>
+                  <p class="menu-desc">San Daniele prosciutto, fresh rocket, cherry tomatoes, parmesan, balsamic glaze</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Diavola</span>
+                    <span class="menu-price">₱420</span>
+                  </div>
+                  <p class="menu-desc">Spicy salami, mozzarella, Calabrian chilli, tomato, olives</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3 class="cat-title"><i class="fas fa-utensils"></i> Pasta</h3>
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Carbonara</span>
+                    <span class="menu-price">₱340</span>
+                  </div>
+                  <p class="menu-desc">Guanciale, egg yolk, Pecorino Romano, black pepper — classic Roman style</p>
+                  <span class="menu-tag">Best Seller</span>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Cacio e Pepe</span>
+                    <span class="menu-price">₱320</span>
+                  </div>
+                  <p class="menu-desc">Tonnarelli pasta, Pecorino Romano, freshly cracked black pepper</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Pesto Genovese</span>
+                    <span class="menu-price">₱350</span>
+                  </div>
+                  <p class="menu-desc">Fresh basil pesto, trofie pasta, green beans, potatoes, pine nuts</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Seafood Linguine</span>
+                    <span class="menu-price">₱420</span>
+                  </div>
+                  <p class="menu-desc">Fresh local seafood, white wine, garlic, cherry tomatoes, parsley, olive oil</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3 class="cat-title"><i class="fas fa-leaf"></i> Starters & Salads</h3>
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Chicken Caesar Salad</span>
+                    <span class="menu-price">₱310</span>
+                  </div>
+                  <p class="menu-desc">Grilled chicken breast, romaine, house Caesar dressing, parmesan, croutons</p>
+                  <span class="menu-tag">Fan Favourite</span>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Burrata</span>
+                    <span class="menu-price">₱380</span>
+                  </div>
+                  <p class="menu-desc">Fresh burrata, heirloom tomatoes, basil oil, sea salt, grilled sourdough</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Bruschetta al Pomodoro</span>
+                    <span class="menu-price">₱220</span>
+                  </div>
+                  <p class="menu-desc">Grilled bread, fresh tomatoes, garlic, basil, extra virgin olive oil</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="menu-panel" id="tab-drinks">
+          <div class="menu-category">
+            <h3 class="cat-title"><i class="fas fa-cocktail"></i> Signature Cocktails</h3>
+            <div class="menu-grid">
+              <div class="menu-card cocktail-card">
+                <div class="cocktail-icon">🍸</div>
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Green Apple Mojito</span>
+                    <span class="menu-price">₱280</span>
+                  </div>
+                  <p class="menu-desc">White rum, fresh green apple, mint, lime, soda — house signature</p>
+                  <span class="menu-tag">Signature</span>
+                </div>
+              </div>
+              <div class="menu-card cocktail-card">
+                <div class="cocktail-icon">🍹</div>
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Sunset Spritz</span>
+                    <span class="menu-price">₱260</span>
+                  </div>
+                  <p class="menu-desc">Aperol, prosecco, blood orange, soda, orange bitters — perfect at dusk</p>
+                </div>
+              </div>
+              <div class="menu-card cocktail-card">
+                <div class="cocktail-icon">🥂</div>
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Palawan Negroni</span>
+                    <span class="menu-price">₱290</span>
+                  </div>
+                  <p class="menu-desc">Gin, Campari, sweet vermouth, coconut infusion, orange peel</p>
+                </div>
+              </div>
+              <div class="menu-card cocktail-card">
+                <div class="cocktail-icon">🍋</div>
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Limoncello Sour</span>
+                    <span class="menu-price">₱270</span>
+                  </div>
+                  <p class="menu-desc">House limoncello, egg white, fresh lemon, sugar, rosemary sprig</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3 class="cat-title"><i class="fas fa-wine-glass-alt"></i> Wine & Beer</h3>
+            <div class="menu-grid">
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">House Red / White Wine</span>
+                    <span class="menu-price">₱220 / glass</span>
+                  </div>
+                  <p class="menu-desc">Curated Italian and international selections, served chilled or at room temperature</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Prosecco</span>
+                    <span class="menu-price">₱260 / glass</span>
+                  </div>
+                  <p class="menu-desc">Italian sparkling wine — crisp, dry, perfect for celebrations by the sea</p>
+                </div>
+              </div>
+              <div class="menu-card">
+                <div class="menu-card-body only">
+                  <div class="menu-name-row">
+                    <span class="menu-name">Local & Import Beers</span>
+                    <span class="menu-price">from ₱120</span>
+                  </div>
+                  <p class="menu-desc">San Miguel, Peroni, Red Horse — cold and ready</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="happy-hour-note">
+            <i class="fas fa-sun"></i>
+            <div>
+              <strong>Daily Happy Hour</strong>
+              <p>2-for-1 on all cocktails during happy hour. Ask our team for today's times!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section class="experience section">
+    <div class="exp-grid">
+      <div class="exp-img-block">
+        <img src="assets/486454245_2104121563385738_4284813193569554150_n..jpg" alt="Bella Vita lively evening" />
+      </div>
+      <div class="exp-content reveal">
+        <p class="section-label">The Experience</p>
+        <h2 class="section-title">More Than a Meal.<br /><em>A Memory.</em></h2>
+        <p>As the sun dips behind the limestone karsts of Bacuit Bay, watch the sky ignite in shades of amber, rose, and violet — cocktail in hand, feet in the sand, wood-fired pizza on the table.</p>
+        <p>That's Bella Vita. That's the beautiful life.</p>
+        <ul class="exp-features">
+          <li><i class="fas fa-check-circle"></i> Open-air beachfront seating</li>
+          <li><i class="fas fa-check-circle"></i> Nightly sunset views over Bacuit Bay</li>
+          <li><i class="fas fa-check-circle"></i> Bamboo & nipa-hut tropical décor</li>
+          <li><i class="fas fa-check-circle"></i> Live music & beach vibes</li>
+          <li><i class="fas fa-check-circle"></i> Private events & group dining</li>
+          <li><i class="fas fa-check-circle"></i> Sandy floor dining room</li>
+        </ul>
+      </div>
+      <div class="exp-img-block">
+        <img src="assets/487207434_2104121470052414_4772688538437141179_n..jpg" alt="Bella Vita chandeliers and sunset" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── GALLERY ─── -->
+  <section id="gallery" class="gallery-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Our World</p>
+        <h2 class="section-title">Gallery</h2>
+        <p class="section-desc">Sun, sand, and la dolce vita — captured in every frame.</p>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall reveal">
+        <img src="assets/489909190_2115142045617023_3228849840589832804_n..jpg" alt="Dinner at sunset" />
+        <div class="gallery-overlay"><span>Sunset Dining</span></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay">
+        <img src="assets/655244724_18086820725521283_964827081194145845_n..jpg" alt="Beachfront seating" />
+        <div class="gallery-overlay"><span>Beachfront Seating</span></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-2">
+        <img src="assets/656515046_18094111394281223_8351639522626214873_n..jpg" alt="Daytime view" />
+        <div class="gallery-overlay"><span>Ocean Views</span></div>
+      </div>
+      <div class="gallery-item tall reveal">
+        <img src="assets/489694289_2115142115617016_1488334087272011171_n..jpg" alt="El Nido sunset" />
+        <div class="gallery-overlay"><span>Bacuit Bay Sunset</span></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay">
+        <img src="assets/655600700_18166426861414335_567107066812186632_n..jpg" alt="Wood-fired pizza" />
+        <div class="gallery-overlay"><span>Wood-Fired Pizza</span></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-2">
+        <img src="assets/650292356_17982052364973238_6993635938348996766_n..jpg" alt="Brick oven" />
+        <div class="gallery-overlay"><span>Brick Oven Craft</span></div>
+      </div>
+      <div class="gallery-item wide reveal">
+        <img src="assets/486454245_2104121563385738_4284813193569554150_n..jpg" alt="Full house dining" />
+        <div class="gallery-overlay"><span>A Lively Evening</span></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay">
+        <img src="assets/629356719_18349282915231317_9135819994162829078_n..webp" alt="Bella Vita at night" />
+        <div class="gallery-overlay"><span>Magic After Dark</span></div>
+      </div>
+    </div>
+
+    <div class="gallery-ig reveal">
+      <p>See more on Instagram</p>
+      <a href="https://www.instagram.com/bellavitaelnido/" target="_blank" rel="noopener" class="btn btn-outline-dark">
+        <i class="fab fa-instagram"></i> @bellavitaelnido
+      </a>
+    </div>
+  </section>
+
+  <!-- ─── REVIEWS ─── -->
+  <section id="reviews" class="reviews-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What Guests Say</p>
+        <h2 class="section-title">Reviews</h2>
+        <div class="reviews-awards">
+          <div class="award-badge">
+            <img src="https://static.tacdn.com/img2/travelers_choice/2023/TC_TA_2023_LL.svg" alt="TripAdvisor Travellers Choice" onerror="this.style.display='none'" />
+            <div class="award-text">
+              <span>TripAdvisor</span>
+              <strong>Travellers' Choice</strong>
+            </div>
+          </div>
+          <div class="rating-big">
+            <div class="stars-big">★★★★★</div>
+            <p>Consistently rated top restaurant in El Nido</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews-track-wrap">
+        <div class="reviews-track" id="reviewsTrack">
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Absolutely the best pizza I've had outside of Italy. The wood-fired crust, the ocean view, the sunset — this place is pure magic. Don't miss the Carbonara!"</p>
+            <div class="review-author">
+              <div class="review-avatar">S</div>
+              <div>
+                <strong>Sarah M.</strong>
+                <span>🇦🇺 Australia · TripAdvisor</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Sitting here at sunset with a Green Apple Mojito and a Margherita — I genuinely didn't want to leave. Best meal of our entire Philippines trip by far."</p>
+            <div class="review-author">
+              <div class="review-avatar">J</div>
+              <div>
+                <strong>Jonas K.</strong>
+                <span>🇩🇪 Germany · Google</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The truffle pizza is OUT OF THIS WORLD. And the view over Bacuit Bay? Priceless. Every traveller in El Nido needs to come here at least once — or every night."</p>
+            <div class="review-author">
+              <div class="review-avatar">M</div>
+              <div>
+                <strong>Mia T.</strong>
+                <span>🇺🇸 United States · TripAdvisor</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Friendly staff, incredible food, gorgeous bamboo interior. We came for the sunset happy hour cocktails and ended up staying for dinner. Absolutely no regrets!"</p>
+            <div class="review-author">
+              <div class="review-avatar">L</div>
+              <div>
+                <strong>Luca R.</strong>
+                <span>🇮🇹 Italy · Google</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"As an Italian, I was skeptical — but I was genuinely impressed. Authentic ingredients, proper technique, and a setting you simply cannot beat. Chef Oliver knows his craft."</p>
+            <div class="review-author">
+              <div class="review-avatar">F</div>
+              <div>
+                <strong>Francesca B.</strong>
+                <span>🇮🇹 Italy · TripAdvisor</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"A must-visit in El Nido. The Caesar Salad is huge and fresh, the pasta is perfectly al dente, and the sunset from the open-air seats is breathtaking. Will be back!"</p>
+            <div class="review-author">
+              <div class="review-avatar">K</div>
+              <div>
+                <strong>Kenji H.</strong>
+                <span>🇯🇵 Japan · Google</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="reviews-nav">
+        <button class="rev-btn" id="revPrev" aria-label="Previous review"><i class="fas fa-chevron-left"></i></button>
+        <div class="rev-dots" id="revDots"></div>
+        <button class="rev-btn" id="revNext" aria-label="Next review"><i class="fas fa-chevron-right"></i></button>
+      </div>
+
+      <div class="reviews-cta reveal">
+        <p>Loved your experience? Share it with the world.</p>
+        <div class="reviews-cta-links">
+          <a href="https://www.tripadvisor.com/Restaurant_Review-g1126757-d10070143-Reviews-Bella_Vita-El_Nido_Palawan_Province_Mimaropa.html" target="_blank" rel="noopener" class="btn btn-ta">
+            <i class="fas fa-circle-dot"></i> Write a TripAdvisor Review
+          </a>
+          <a href="https://g.page/r/bellavitaelnido/review" target="_blank" rel="noopener" class="btn btn-google">
+            <i class="fab fa-google"></i> Leave a Google Review
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── LOCATION & HOURS ─── -->
+  <section id="location" class="location-section section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Find Us</p>
+        <h2 class="section-title">Location & Hours</h2>
+      </div>
+      <div class="location-grid">
+        <div class="location-info reveal">
+          <div class="info-block">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Address</h4>
+              <p>Corong Corong Beach<br />El Nido, Palawan 5313<br />Philippines</p>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Hours</h4>
+              <div class="hours-table">
+                <div class="hours-row"><span>Monday – Sunday</span><span class="hours-time">11:00 AM – 9:30 PM</span></div>
+                <div class="hours-row happy"><span>Happy Hour</span><span class="hours-time">Daily · Ask staff</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Contact</h4>
+              <a href="tel:+639053648534">+63 905 364 8534</a><br />
+              <a href="https://wa.me/639053648534" target="_blank" rel="noopener">Message on WhatsApp</a>
+            </div>
+          </div>
+          <div class="info-block">
+            <div class="info-icon"><i class="fab fa-instagram"></i></div>
+            <div>
+              <h4>Follow Us</h4>
+              <a href="https://www.instagram.com/bellavitaelnido/" target="_blank" rel="noopener">@bellavitaelnido</a>
+            </div>
+          </div>
+
+          <div class="getting-here">
+            <h4>Getting Here</h4>
+            <p>We're located along Corong Corong Beach, a short tricycle ride from El Nido town centre. Just ask any local for Bella Vita — everyone knows us!</p>
+          </div>
+        </div>
+        <div class="location-map reveal reveal-delay">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.5!2d119.4055!3d11.1673!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a4ba4c1ecef6c7%3A0x4a5c8dd6c7e4ef8a!2sBella%20Vita%20El%20Nido!5e0!3m2!1sen!2sph!4v1699999999999!5m2!1sen!2sph"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Bella Vita on Google Maps"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT / RESERVATION ─── -->
+  <section id="contact" class="contact-section section">
+    <div class="contact-bg">
+      <img src="assets/487184907_2105503406580887_7082003818802948814_n..jpg" alt="Bella Vita sunset" />
+      <div class="contact-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-text reveal">
+          <p class="section-label light">Reserve Your Spot</p>
+          <h2 class="section-title light">Join Us for<br /><em>La Bella Vita</em></h2>
+          <p class="contact-sub">Make a reservation or enquire about private events & group dining. We'd love to have you.</p>
+          <div class="contact-quick">
+            <a href="https://wa.me/639053648534?text=Hello%2C%20I%27d%20like%20to%20make%20a%20reservation%20at%20Bella%20Vita!" target="_blank" rel="noopener" class="btn btn-wa-big">
+              <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+            <a href="tel:+639053648534" class="btn btn-call">
+              <i class="fas fa-phone"></i> Call Us
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal reveal-delay">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name *</label>
+                <input type="text" id="fname" name="fname" placeholder="Maria" required />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name *</label>
+                <input type="text" id="lname" name="lname" placeholder="Santos" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="maria@email.com" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" name="guests">
+                  <option value="">Select</option>
+                  <option>1–2</option>
+                  <option>3–4</option>
+                  <option>5–8</option>
+                  <option>9+</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Special requests, dietary needs, celebration details..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Send Reservation Request</button>
+            <p class="form-note">We'll confirm within 24 hours. For urgent bookings, WhatsApp is fastest.</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Grazie mille!</h3>
+            <p>Your message has been received. We'll be in touch soon to confirm your reservation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-bella">Bella</span><span class="logo-vita">Vita</span>
+          </div>
+          <p class="footer-tagline">Italian beachfront restaurant & bar<br />Corong Corong Beach, El Nido, Palawan</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bellavitaelnido/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/639053648534" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/bellavitaelnido" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Reservations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Visit Us</h5>
+          <p>Corong Corong Beach<br />El Nido, Palawan 5313<br />Philippines</p>
+          <p class="mt-sm"><strong>Hours:</strong><br />Daily · 11:00 AM – 9:30 PM</p>
+          <p class="mt-sm"><a href="tel:+639053648534">+63 905 364 8534</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Recognised By</h5>
+          <div class="footer-awards">
+            <div class="footer-award">
+              <i class="fas fa-award"></i>
+              <span>TripAdvisor<br /><strong>Travellers' Choice</strong></span>
+            </div>
+            <div class="footer-award">
+              <i class="fas fa-star"></i>
+              <span>Top Rated<br /><strong>#1 Pizza in El Nido</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Bella Vita El Nido. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color:#E8754A"></i> in El Nido, Palawan</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
